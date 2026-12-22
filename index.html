@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas | A World of Wishes</title>
+
+    <meta name="description"
+          content="A beautiful Christmas greeting filled with love, peace, hope and happiness.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Snow animation -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">✦ Christmas Wishes</a>
+
+            <a href="#message" class="nav-link">Our Message</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-heading">
+                    A SEASON OF LOVE, PEACE & JOY
+                </p>
+
+                <h1>
+                    Merry <span>Christmas</span>
+                </h1>
+
+                <p class="hero-description">
+                    May your world be filled with beautiful moments,
+                    peaceful hearts and endless happiness.
+                </p>
+
+                <a href="#message" class="main-button">
+                    Discover the Message ↓
+                </a>
+
+            </div>
+
+            <!-- Christmas Tree -->
+            <div class="tree-area">
+
+                <div class="star">★</div>
+
+                <div class="tree">
+                    <div class="tree-layer layer-one"></div>
+                    <div class="tree-layer layer-two"></div>
+                    <div class="tree-layer layer-three"></div>
+                    <div class="tree-layer layer-four"></div>
+                </div>
+
+                <!-- Tree Lights -->
+                <div class="lights">
+                    <span class="light red"></span>
+                    <span class="light blue"></span>
+                    <span class="light yellow"></span>
+                    <span class="light pink"></span>
+                    <span class="light green"></span>
+                    <span class="light red"></span>
+                    <span class="light yellow"></span>
+                    <span class="light blue"></span>
+                    <span class="light pink"></span>
+                    <span class="light green"></span>
+                </div>
+
+                <div class="tree-trunk"></div>
+
+                <div class="gift gift-one">🎁</div>
+                <div class="gift gift-two">🎁</div>
+
+            </div>
+
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="message-section">
+
+            <p class="section-label">A SPECIAL MESSAGE</p>
+
+            <h2>Christmas Is More Than Gifts</h2>
+
+            <p class="message-text">
+                Christmas reminds us that the greatest gifts are not
+                wrapped in paper. They are love, kindness, forgiveness,
+                friendship and the beautiful memories we create together.
+            </p>
+
+        </section>
+
+        <!-- Poem Section -->
+        <section class="poem-section">
+
+            <p class="section-label">WORDS FROM THE HEART</p>
+
+            <h2>A Little Gift of Words</h2>
+
+            <div class="poem-card">
+
+              
+
+                <p class="poem">
+                    All I can send is a thought,<br>
+                    A memory of you held close...<br>
+                    I have no treasures, wealth or riches,<br>
+                    No expensive present to give.
+                </p>
+
+                <div class="poem-divider"></div>
+
+                
+
+            </div>
+
+        </section>
+
+        <!-- Wishes -->
+        <section class="wishes-section">
+
+            <p class="section-label">SHARE THE JOY</p>
+
+            <h2>My Christmas Wishes For You</h2>
+
+            <div class="wishes-grid">
+
+                <article class="wish-card">
+                    <span>❤️</span>
+                    <h3>Love</h3>
+                    <p>May your life be surrounded by love and kindness.</p>
+                </article>
+
+                <article class="wish-card">
+                    <span>🕊️</span>
+                    <h3>Peace</h3>
+                    <p>May peace fill your heart and your home.</p>
+                </article>
+
+                <article class="wish-card">
+                    <span>✨</span>
+                    <h3>Hope</h3>
+                    <p>May every new day bring hope and new opportunities.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Final Greeting -->
+        <section class="final-section">
+
+            <div class="final-star">✦</div>
+
+            <h2>Merry Christmas!</h2>
+
+            <p>
+                May the magic of Christmas stay in your heart
+                throughout the coming year.
+            </p>
+
+            <h3>With love and warm wishes ❤️</h3>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Made with ❤️ for everyone celebrating Christmas around the world.
+        </p>
+
+        <p>© <span id="year"></span> Christmas Wishes</p>
+    </footer>
+
+    <!-- Background Music -->
+    <audio id="christmasMusic" loop>
+        <source src="christmas-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button"
+            aria-label="Play Christmas music">
+        🎵 Play Music
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
